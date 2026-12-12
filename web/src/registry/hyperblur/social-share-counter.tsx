@@ -209,7 +209,7 @@ const css = `
 .hb-xc8-bar { display: flex; gap: 2px; height: 6px; border-radius: 999px; overflow: hidden; background: #1a1a1a; }
 .hb-xc8-seg { height: 100%; min-width: 3px; background: var(--hb-xc8-c); border-radius: 2px; transition: flex-grow 0.7s cubic-bezier(0.2, 0.9, 0.2, 1), filter 0.3s ease; }
 .hb-xc8-seg[data-hot="true"] { filter: brightness(1.35); }
-.hb-xc8-chips { display: grid; grid-template-columns: repeat(auto-fit, minmax(64px, 1fr)); gap: 6px; }
+.hb-xc8-chips { display: grid; grid-template-columns: repeat(auto-fit, minmax(88px, 1fr)); gap: 6px; }
 .hb-xc8-chip {
   --hb-xc8-c: #7fb3ff;
   position: relative;
@@ -219,7 +219,7 @@ const css = `
   gap: 7px;
   height: 36px;
   margin: 0;
-  padding: 0 10px;
+  padding: 0 8px;
   border: 0;
   border-radius: 10px;
   font: inherit;
