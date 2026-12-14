@@ -1,0 +1,23 @@
+name: Bug report
+description: Something looks or behaves wrong in an item
+labels: [bug]
+body:
+  - type: input
+    id: slug
+    attributes:
+      label: Item
+      description: Slug or link, for example https://hyperblur.dev/effects/glitch-text
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you expected and what you saw. Screenshots or recordings help.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Browser and framework
+      description: For example Chrome 130, Next.js 16, React 19

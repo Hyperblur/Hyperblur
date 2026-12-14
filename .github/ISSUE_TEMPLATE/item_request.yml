@@ -1,0 +1,11 @@
+name: Item request
+description: Suggest a new effect, component or block
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should it do
+      description: Describe the effect or component and where you would use it. Links to references are welcome.
+    validations:
+      required: true

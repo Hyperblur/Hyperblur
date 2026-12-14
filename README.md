@@ -21,7 +21,9 @@
 </p>
 
 <p align="center">
-  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <a href="https://github.com/Hyperblur/Hyperblur/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Hyperblur/Hyperblur/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/Hyperblur/Hyperblur/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Hyperblur/Hyperblur?style=flat"></a>
   <a href="https://www.npmjs.com/package/@hyperblur/mcp"><img alt="npm: @hyperblur/mcp" src="https://img.shields.io/npm/v/@hyperblur/mcp?label=%40hyperblur%2Fmcp"></a>
 </p>
 
@@ -83,7 +85,7 @@ You can also paste an item's prompt from its page into any coding agent, with no
 
 ## Contribute
 
-Add or edit an effect in `web/src/registry/hyperblur`, describe it in `web/src/registry/meta.ts`, and run `node web/scripts/check-css.mjs` to make sure CSS names stay unique. The registry JSON at https://hyperblur.dev/r is built from this folder. Issues and pull requests are welcome.
+Add or edit an effect in `web/src/registry/hyperblur`, describe it in `web/src/registry/meta.ts`, and run `node web/scripts/check-css.mjs` to make sure CSS names stay unique. The registry JSON at https://hyperblur.dev/r is built from this folder. See [CONTRIBUTING.md](CONTRIBUTING.md). Issues and pull requests are welcome.
 
 ## License
 
